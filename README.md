@@ -3,6 +3,8 @@
 Track your expenses from the command line, and see what you spent by week,
 month, quarter, half-year or year. Needs Python 3.10 or later and nothing else.
 
+Project page: <https://github.com/Robertkip/expense-tracker/tree/main>
+
 ## Install
 
 From this folder, with [pipx](https://pipx.pypa.io):
